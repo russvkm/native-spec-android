@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Gradle files
 .gradle/
 build/
@@ -33,7 +32,6 @@ google-services.json
 
 # Android Profiling
 *.hprof
-=======
 *.iml
 .gradle
 /local.properties
@@ -49,4 +47,3 @@ google-services.json
 .externalNativeBuild
 .cxx
 local.properties
->>>>>>> e40b809 (initial commit)
